@@ -140,3 +140,8 @@ Introduction to relational Model. Structure of relational databases – fundamen
 Entity relationship design issues – weak entity sets – extended ER features – reduction to relational schemas. SQL and advanced SQL: nested sub queries – complex queries – views – join relations – authorization  - functions and procedural constructs. Relational database design : features of a good relational design – atomic domains and 1NF – decomposition using functional dependencies (2NF) – 3NF , 4NF, BCNF – functional dependency theory.
 <br>'''Unit 3'''<br>
 Decomposition using functional dependencies – decomposition using multi-valued dependencies – PJNF and DKNF. Transaction management: transactions – concept – state – atomicty and durability – concurrent executions – serializability – concurrency control – lock based protocols – deadlock handling.
+
+==Computer Organization and Architecture CSE210 (4 Credits)==
+
+==Java Programming CSE390 (3 Credits)====
+
