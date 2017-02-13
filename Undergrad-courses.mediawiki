@@ -1,0 +1,41 @@
+= Mathematics =
+
+#Calculus, Matrix Algebra and Ordinary Differential Equations MAT111 (4 Credits)
+#Vector Calculus, Fourier Series and Partial Differential Equations MAT112 (4 Credits)
+#Integral Transforms and Complex Analysis MAT211 (4 Credits)
+#Mathematical Statistics and Numerical Methods MAT212 (4 Credits)
+#Discrete Mathematics MAT220 (3 Credits)
+
+==Calculus, Matrix Algebra and Ordinary Differential Equations MAT111 (4 Credits)==
+
+'''Unit 1'''<br>
+Linear system of equations, Gauss elimination, rank of a matrix, linear dependence. Solutions of linear systems: existence, uniqueness, general form, Eigen values, Eigen vectors, applications of Eigen value problems, symmetric, skew-symmetric and orthogonal matrices, complex matrices: Hermitian, Skew Hermitian, Unitary, similarity of matrices, basis of Eigen vectors, diagonalization.<br>
+'''Unit2'''<br>
+Derivatives, Curve sketching, improper integral. Basic concepts and idea, exact differential equations, integrating factors, orthogonal trajectories of curves.<br>
+'''Unit3'''<br>
+Review of linear differential equations and Bernoulli equation, modeling: mixing problem, electric circuits. Review of homogeneous linear equations of second order, Euler-Cauchy equations, solution by undetermined coefficients, and solution by variation of parameters. System of linear equation, basic concepts and theory, homogeneous systems with constant coefficients, phase plane, critical points. Criterion for critical points and stability.<br>
+== Vector Calculus, Fourier Series and Partial Differential Equations MAT112 (4 Credits)==
+'''Unit 1'''<br>
+Vector and scalar functions, derivatives, curves, tangents, arc length, curves in mechanics, velocity and acceleration, gradient of a scalar field, directional derivative, divergence of a vector fieldt, curl of a vector field. Line integrals independent of path.
+<br>'''Unit 2'''<br>
+Green’s theorem in the plane, surfaces for surface intefrals, surface integrals, triple integrals-  Gauss divergence theorem, Stoke’s theorem.
+<br>'''Unit 3'''<br>
+Periodic functions, trigonometric series, Fourier series, functions of any periodic p = 2L, even and odd functions, half range expansions , complex Fourier series, applications of Parseval’s identity. Basic concepts, modeling; vibrating string ,wave equation, separation of variables, use of Fourier series, d’Alembert’s solution of wave equation, heat equation; Solution by Fourier Series.
+
+==Integral Transforms and Complex Analysis MAT211 (4 Credits)==
+'''Unit 1'''<br>
+Complex numbers, complex plane, polar form of complex numbers. Powers and roots, derivative. Analytic functions, Cauchy-Reimann equations, Laplace equation, conformal mapping, exponential function, trigonometric functions, hyperbolic functions, logarithms, general power, linear fractional transformation.
+<br>'''Unit 2'''<br>
+Complex line integral, Cauchy integral theorem, Cauchy integral formula, derivatives of analytic functions. Power series, Taylor series and Maclaurin series. Laurent series, zeros and singularities, residues, Cauchy residue theorem, evaluation of real integrals using residue theorem.
+<br>'''Unit 3'''<br>
+Laplace transforms, inverse transforms, linearity, shifting, transforms of derivatives and integrals, differential equations, unit step function, second shifting theorem. Dirac’s delta function.  Differentiation and integration of transforms. Convolution, integral equations, partial fractions, differential equations, systems of differential equations.
+Fourier integrals, Fourier cosine and sine transforms, Fourier  transforms.
+==Mathematical Statistics and Numerical Methods MAT212 (4 Credits)==
+<br>'''Unit 1'''<br>
+Probability, random variables, probability distributions (continuoes and discrete), mean and variance of a distribution, expectation and moment generating functions, binomial, poisson and normal distributions, random sampling, estimation of parameters.
+<br>'''Unit 2'''<br>
+Confidence interval and central limit theorem, testing of hypoethesis.
+Solution of equations by iterative methods, interpolation.
+<br>'''Unit 3'''<br>
+Numerical integration and differentiation, solution of linear systems by iterative methods, Eigen values of matrices by iterative methods. Numerical solutions for ordinary differential  equations.
+
