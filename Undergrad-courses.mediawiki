@@ -39,3 +39,56 @@ Solution of equations by iterative methods, interpolation.
 <br>'''Unit 3'''<br>
 Numerical integration and differentiation, solution of linear systems by iterative methods, Eigen values of matrices by iterative methods. Numerical solutions for ordinary differential  equations.
 
+=Computer Science=
+==Computer Programming CSE100 (4 Credits)==
+<br>'''Unit 1'''<br>
+Introduction to problem solving – algorithm development, flowcharting. C fundamentals, datatypes, variables, constants enumerations, operators, bitwise operators, expressions, type cast, data input and output statements – formatted and unformatted, control structures. Arrays –defining an array, processing an array, multidimensional arrays.
+<br>'''Unit 2'''<br>
+Strigns, string handling functions. User defined functions – defining a function, function prototypes, calling a function, passing arguments to a function, recursion. Pointers. Dynamic memory allocation.
+<br>'''Unit 3'''<br>
+Structures – declaration, initialization, bitfields, operations on structures. Pointers to structures. Files – file operations for binary and text files, file I/O statements. Random file access – rewind, ftell, fseek. Command line arguments, Preprocessor – macros.
+==Operating Systems CSE300 (4 Credits)==
+<br>'''Unit 1'''<br>
+Introduction to operating systems: overview – types of systems – computer system operations – hardware protection – operating systems services – system calls – system structure – virtual machines. Process management :Process concepts, process scheduling – operations on process – cooperating process- interprocess communication - multi threading models – threading issues – thread types – CPU scheduling – scheduling algorithms. 
+<br>'''Unit 2'''<br>
+Process synchronization: critical section problem – synchronization hardware semaphores- classical problems of synchronization- critical regions – monitors- deadlocks – deadlock characterization – methods of handling deadlocks- deadlock prevention – avoidance – detection and recovery. Storage management: memory management- swapping – contiguous memory allocation.
+<br>'''Unit 3'''<br>
+Paging and segmentation – segmentation with paging – virtual memory – demand paging – process creation- page replacement – thrashing. File systems: directory structure – directory implementation – disk scheduling.
+Case study : threading concepts in operating systems, kernel structures.
+==Object Oriented Programming CSE220 (4 Credits)==
+<br>'''Unit 1'''<br>
+Comparison of carious programming methodologies, OOPS concepts, C and C++, compilers for C++, structure of C++ program, revision of data types, control statements, arrays, insertion and extraction operators, manipulators. Structures,functions within structures, access specifies, classes and objects, array within a class , array of objects, scope resolution operator, inline functions, static class members. References and reference parameters, default arguments.
+<br>'''Unit 2'''<br>
+Pointers and dynamic memory allocation, Constructors and destructors, friend functions. Objects as members of classes. Friend classes. Function overloading, overloading a constructor, this pointer. Operator overloading with member functions and friend functions, overloading stream insertion and stream extraction operators, type conversion.
+<br>'''Unit 3'''<br>
+Inheritance, types of inheritance, function overriding, virtual base class, run time polymorphism, virtual functions, pure virtual function, abstract class. Files and file polymorphism, virtual functions, pure virtual function, abstract class, File handling, function templates and class templates, exception handling.
+==Data Structures CSE 220 (4 Credits)==
+<br>'''Unit 1'''<br>
+Introduction: abstract data type – array – classes – templates –STL. Stacks, queues, linked list and recursion: using recursion – linear, binary and multiple recursions, stact – ADT, array based implementation, implementing recursion and function calls, queues 0 ADT, array based implementation, double ended queue, circular queue.
+<br>'''Unit 2'''<br>
+Linked list – ADT, singly linked list, doubly linked list, circular linked list, stack and queue. STL: vectors – lists – sequences – iterators – hierarchical sequence of ADTs. Trees: ADT – basic tree traversals – binary tree – data structure for representing trees. Priority queues: ADT – implementation – heaps.
+<br>'''Unit 3'''<br>
+Types of trees – binary search tree, AVL tree, (2,4) tree, red-black tree. Graphs: ADT- data structure for graphs – basic traversal – directed graphs – weighted graphs – definition of spanning tree. Dictionaries and hashing:  dictionary ADT- hash tables – skip list – complexity.
+
+==Design and Analysis of Algorithms CSE330 (4 Credits)==
+<br>'''Unit 1'''<br>
+Introduction: growth functions – recurrence relation 0 methods – master method. Sorting: bubble – insertion sort – selection sort. Divide and conquer: quick sort- merge sort – bucket sort- lower bounds – heap sort – comparisons of sorting.
+<br>'''Unit 2'''<br>
+Greedy algorithm: fractional knapsack problem – task scheduling problem. Dynamic programming .
+<br>'''Unit 3'''<br>
+Graph algorithms: graph travels (DFS, BFS) – biconnected components – strong connectivity, shortest path algorithms – Dijkstra – Bellman Ford – Floyd Warshall. All pair shortest path algorithm 0 minimum spanning tree – Kruskal – Prim’s – Baruvka’s. NP problems : definition – P, NP, NP complete, NP hard and co-NP, examples – P,NP.
+==Structure and Interpretation of Computer Programs CSE221 (4 Credits)==
+<br>'''Unit 1'''<br>
+Introduction to the elements of programming languages : different types of programming languages – describing the syntax and semantics – lexical and syntax analysis – bindings – type checking – scopes and different types of parameter passing methods.
+<br>'''Unit 2'''<br>
+Introduction to LISP and scheme-building abstractions with procedures- the elements of programming procedures and the process they generate – formulate abstractions with higher order procedures. Building abstractions with data: introduction to data abstraction – hierarchical data and the closure property – symbolic data – multiple representations for abstract data – systems with generic operations.
+<br>'''Unit 3'''<br>
+Modularity , objects and state: assignment and local state – the environment model of evaluation – modeling with mutable data- concurrency streams. Metalinguistic abstraction: the metacircular evaluator – lazy evaluation 0 variation on scheme. Nondeterministic computing – logic programming – Introduction to PROLOG.
+
+==Database Management Systems CSE340 (4 Credits)==
+<br>'''Unit 1'''<br>
+Introduction to relational Model. Structure of relational databases – fundamental relational algebra operations – additional relational algebra operations. SQL : background – SQL data types and schemas. Integrity constraints – data definition – basic structure of SQL queries – set operations – aggregate functions – null values. Database design: overview of design process – the entity relationship model – constraints – entity relationship diagrams.
+<br>'''Unit 2'''<br>
+Entity relationship design issues – weak entity sets – extended ER features – reduction to relational schemas. SQL and advanced SQL: nested sub queries – complex queries – views – join relations – authorization  - functions and procedural constructs. Relational database design : features of a good relational design – atomic domains and 1NF – decomposition using functional dependencies (2NF) – 3NF , 4NF, BCNF – functional dependency theory.
+<br>'''Unit 3'''<br>
+Decomposition using functional dependencies – decomposition using multi-valued dependencies – PJNF and DKNF. Transaction management: transactions – concept – state – atomicty and durability – concurrent executions – serializability – concurrency control – lock based protocols – deadlock handling.
