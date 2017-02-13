@@ -86,7 +86,7 @@ Confidence interval and central limit theorem, testing of hypoethesis.
 Solution of equations by iterative methods, interpolation.
 <br>'''Unit 3'''<br>
 Numerical integration and differentiation, solution of linear systems by iterative methods, Eigen values of matrices by iterative methods. Numerical solutions for ordinary differential  equations.
-==Discrete mathematics==
+==Discrete mathematics MAT220 (4 Credits)==
 <br>'''Unit 1'''<br>
 Logic, mathematical reasoning and counting: Logic, prepositional equivalence, predicate and quantifiers, functions, mathematical induction. Recursive definitions, recursive algorithms, basics of counting, pigeon hole principle, permutation and combinations.
 Relations and their properties: Cartesian products and relations, pigeonhole principle, function composition and inverse functions.
