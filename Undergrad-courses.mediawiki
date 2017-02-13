@@ -86,6 +86,15 @@ Confidence interval and central limit theorem, testing of hypoethesis.
 Solution of equations by iterative methods, interpolation.
 <br>'''Unit 3'''<br>
 Numerical integration and differentiation, solution of linear systems by iterative methods, Eigen values of matrices by iterative methods. Numerical solutions for ordinary differential  equations.
+==Discrete mathematics==
+<br>'''Unit 1'''<br>
+Logic, mathematical reasoning and counting: Logic, prepositional equivalence, predicate and quantifiers, functions, mathematical induction. Recursive definitions, recursive algorithms, basics of counting, pigeon hole principle, permutation and combinations.
+Relations and their properties: Cartesian products and relations, pigeonhole principle, function composition and inverse functions.
+<br>'''Unit 2'''<br>
+Representing relations, closure of relations, partial ordering, equivalence relations and partitions.
+Advanced counting techniques and relations: Recurrence relations, solving recurrence relations, generating functions, solutions of homogeneous recurrence relations, divide and conquer relations, inclusion-exclusion.
+<br>'''Unit 3'''<br>
+Graph theory: Introduction to graphs, graph operations, graph and matrices, graph isomorphism, connectivity, Euler and Hamilton paths, shortest path problem, planar graph, graph colorings and chromatic polynomials.
 
 =Computer Science=
 ==Computer Programming CSE100 (4 Credits)==
