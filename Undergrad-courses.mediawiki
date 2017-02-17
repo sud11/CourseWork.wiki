@@ -152,5 +152,5 @@ Decomposition using functional dependencies – decomposition using multi-valued
 
 ==Computer Organization and Architecture CSE210 (4 Credits)==
 
-==Java Programming CSE390 (3 Credits)==
+==Java Programming CSE390 (1 Credits)==
 
